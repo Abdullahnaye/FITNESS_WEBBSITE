@@ -1,0 +1,101 @@
+@media (max-width: 600px) {
+#banner .bannercnt h2 {
+    font-size: 32px;
+   
+    margin-top: 20px;
+}
+#banner .bannercnt h2 span {
+    display: inline; 
+    font-size: 36px; 
+  }
+#banner .bannercnt .btn-primary,
+#banner .bannercnt .btn
+{
+    padding: 8px 30px;
+    border-radius: 20px;
+    display: inline-block;
+
+}
+header .nav-item .active,
+header .nav-item:hover
+{
+    border-bottom: transparent;
+    
+}
+
+#experiance .border_right {
+    border-bottom:1px solid red;
+    border-radius: 0 10px 10px 10px;
+    box-shadow: 0 16px 24px 0 rgba(217, 10, 20, 0.16);
+
+      margin: 26px 30px;
+}
+#fitness .card1 {
+margin: 25px 0 0 0 ;
+}
+
+
+#customer .customercard{
+  
+    padding: 0 0 0 0;
+width: 193px;
+height: 232px;
+   
+margin:0 0 0 -30px;
+}
+#customer .customercard h2{
+  padding-top: 10px;
+}
+#customer .customercard h6{
+  text-align: center;
+}
+#customer .customercard p {
+    
+    font-size: 10px;
+    
+    margin-left: 6px;
+    line-height: 17px;
+}
+#customer{
+    margin-bottom: 50px;
+}
+#trainer h2{
+  text-align: center
+}
+#trainer p{
+  font-size: 12px;
+}
+
+
+#footer .company_manu h2{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+text-transform: capitalize;
+text-align: center;
+color: var(--red-red-500);
+margin: 20px 0 40px;
+}
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 992px) and (min-width: 601px) {
+
+}

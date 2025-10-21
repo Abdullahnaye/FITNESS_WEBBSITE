@@ -1,0 +1,716 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS:wght@100..400&family=Vazirmatn:wght@100..900&display=swap');
+:root {
+	--red-red-50: #fbe7e8;
+	--red-red-100: #f3b3b6;
+	--red-red-200: #ee8e93;
+	--red-red-300: #e65b62;
+	--red-red-400: #e13b43;
+	--red-red-500: #d90a14;
+	--red-red-600: #c50912;
+	--red-red-700: #9a070e;
+	--red-red-800: #77060b;
+	--red-red-900: #5b0408;
+	--orange-orange-50: #faede8;
+	--orange-orange-100: #f0c8b7;
+	--orange-orange-200: #e8ae94;
+	--orange-orange-300: #de8864;
+	--orange-orange-400: #d77145;
+	--orange-orange-500: #cd4e17;
+	--orange-orange-600: #bb4715;
+	--orange-orange-700: #923710;
+	--orange-orange-800: #712b0d;
+	--orange-orange-900: #56210a;
+	--grey-grey-50: #ececec;
+	--grey-grey-100: #c5c5c5;
+	--grey-grey-200: #a9a9a9;
+	--grey-grey-300: #828282;
+	--grey-grey-400: #6a6a6a;
+	--grey-grey-500: #454545;
+	--grey-grey-600: #3f3f3f;
+	--grey-grey-700: #313131;
+	--grey-grey-800: #262626;
+	--grey-grey-900: #1d1d1d;
+	--red-button-normal: #d90a14;
+	--red-button-normal-:hover: #c30912;
+	--red-button-normal-:active: #ae0810;
+	--orange-button-normal: #cd4e17;
+	--orange-button-normal-:hover: #b94615;
+	--orange-button-normal-:active: #a43e12;
+    --font-family: "Vazirmatn", sans-serif;
+   --second-family: "Playwrite DE SAS", sans-serif;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style: none;
+}
+h1,h2,h3,h4,h5,h6,span,ul,ol,p{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+a{
+text-decoration: none;
+}
+body{
+    font-family: var(--font-family);
+    background: var(--grey-grey-900);
+}
+.btn{
+    padding: 7px 16px;
+    border: 1px solid var(--orange-orange-500);
+border-radius: 12px;
+color: var(--orange-orange-500);
+text-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+transition: 0.35s;
+
+}
+.btn:hover{
+    background-color: #de8864;
+     border: 1px solid #de8864; 
+}
+.btn-primary{
+    border-radius: 12px;
+padding: 7px 16px;
+background: var(--red-red-500);
+color: #fff;
+transition: 0.35s;
+}
+.btn-primary:hover{
+    background-color: #bb4715;
+}
+.lh-0{
+    line-height: 0;
+}
+/* -- === HEADER STRATS HERE === -- */
+header .nav-item{
+margin:0 30px;
+transition: 0.35s ease-in;
+list-style: none;
+}
+header .navbar-toggler-icon{
+    color: #fff;
+    outline: #fff;
+}
+header .nav-item .active,
+header .nav-item:hover
+{
+    border-bottom: 1px solid #D90A14;
+    
+}
+header .nav-item a{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+}
+header .nav-item:hover a{
+    color:  #D90A14;
+}
+
+header .login_part a{
+    font-family: var(--font-family);
+font-weight: 300;
+font-size: 14px;
+text-align: center;
+margin: 0 10px;}
+
+/* -- === HEADER ENDS HERE === -- */
+/* -- === BANNER STARTS HERE === -- */
+
+#banner .bannercnt h2{
+    font-family: var(--font-family);
+font-weight: 800;
+font-size: 40px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+margin-top: 170px;
+}
+#banner .bannercnt h2 span{
+font-family: var(--second-family);
+font-weight: 400;
+font-size: 60px;
+background: linear-gradient(90deg, #d20c13 0%, #cc4e17 100%);
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+margin-bottom: 10px;
+display: block;
+}
+#banner .bannercnt p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+text-transform: capitalize;
+text-align: justify;
+color: #fff;
+margin: 36px 0;
+}
+#banner .bannercnt .btn-primary,
+#banner .bannercnt .btn
+{
+    padding: 8px 70px;
+    border-radius: 20px;
+
+}
+#banner .bannerimg{
+    margin-top: 30px;
+    position: relative;
+}
+
+#banner .card1 {
+  box-shadow: 0 16px 24px 0 #77060b;
+  width: 119px;
+  height: 66px;
+  background: var(--grey-grey-900);
+  border-radius: 20px;
+  position: absolute;
+  top: 160px;
+  left: 40px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50px);
+  transition: all 0.6s ease;
+  transition-delay: 0s;
+}
+#banner .card1.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+#banner .imgcard1 h5{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+padding: 10px 0 4px;
+}
+#banner .imgcard1 p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 12px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+}
+.card2 {
+  position: absolute;
+  box-shadow: 0 16px 24px 0 rgba(217, 10, 20, 0.16);
+  background: var(--grey-grey-900);
+  border-radius: 20px;
+  padding: 6px 36px;
+  width: 162px;
+  height: 66px;
+  top: 70px;
+  right: 0;
+
+  
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(50px); 
+  transition: all 0.6s ease;
+  transition-delay: 0.2s;
+}
+
+
+.card2.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0); 
+}
+.card3 {
+  border-radius: 20px;
+  padding: 6px 36px;
+  width: 157px;
+  height: 66px;
+  box-shadow: 0 16px 24px 0 rgba(217, 10, 20, 0.16);
+  background: var(--grey-grey-900);
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+
+ 
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50px); 
+  transition: all 0.6s ease;
+  transition-delay: 0.4s;
+}
+
+
+.card3.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0); 
+}
+.card4 {
+  border-radius: 20px;
+  padding: 6px 36px;
+  width: 134px;
+  height: 66px;
+  box-shadow: 0 16px 24px 0 rgba(217, 10, 20, 0.16);
+  background: var(--grey-grey-900);
+  position: absolute;
+  bottom: 90px;
+  right: 0;
+  transition-delay: 0.6s;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(50px); 
+  transition: all 0.6s ease;
+}
+
+.card4.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0); 
+}
+
+/* -- === BANNER ENDS HERE === -- */
+/* -- === EXPERIANCE STRATS HERE === -- */
+#experiance{
+    margin: 80px 0;
+}
+#experiance .border_right{
+    border-right: 1px solid var(--red-red-500);
+    margin-right: 30px;
+}
+#experiance .card1 h4{
+   font-weight: 500;
+font-size: 16px;
+color: #fff;
+
+}
+#experiance .card1 h4 span{
+    font-weight: 700;
+font-size: 36px;
+text-transform: capitalize;
+color: var(--red-red-500);
+}
+#experiance .card1 p{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 11px;
+text-transform: capitalize;
+text-align: center;
+color: #888;
+margin-left: -15px;
+}
+.color_changes span{
+    color: var(--orange-orange-500) !important;
+
+
+}
+
+/* -- === EXPERIANCE ENDS HERE === -- */
+/* -- ===SERVICE STRATS HERE === -- */
+#service h4{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+}
+#service h4 span{
+    color: var(--red-red-500);
+}
+#service p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+margin: 24px 0;
+}
+#service .servicecard{
+    position: relative;
+}
+#service .btn{
+    position: absolute;
+    bottom: 16px;
+    left: 25px;
+    color: #fff;
+
+}
+
+
+/* -- === SERVICE ENDS HERE === -- */
+/* -- === FITNESS TOOLS STARTS HERE=== -- */
+#fitness{
+    margin: 80px 0;
+}
+
+#fitness h1{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+}
+#fitness h1 span{
+    color: var(--red-red-500);
+}
+
+
+#fitness p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+margin: 24px 0;
+}
+#fitness .card1 {
+    border: 3px solid var(--orange-orange-500);
+border-radius: 8px;
+padding: 24px;
+box-shadow: 0 1px 8px 0 rgba(217, 10, 20, 0.12);
+margin: 0 0 0 0 ;
+}
+#fitness .card1 p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+text-transform: capitalize;
+text-align: center;
+color: var(--orange-orange-500);
+}
+#fitness .card1 p span{
+    font-family: var(--second-family);
+font-weight: 400;
+font-size: 32px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+display: block;
+margin: 6px 0; 
+}
+#fitness .card1 h4{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+text-transform: capitalize;
+text-align: justify;
+color: #fff;
+line-height: 20px;
+}
+#fitness .card1 .features{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+text-transform: capitalize;
+text-align: center;
+color: var(--orange-orange-600);
+}
+#fitness .card1 ul{
+    margin-left: 10px;
+}
+#fitness .card1 ul,li{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+text-transform: capitalize;
+text-align: justify;
+color: #fff;
+list-style:circle ;
+}
+#fitness .card1 h2{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 28px;
+text-align: center;
+color: #fff;
+margin: 16px 0;
+}
+#fitness .card1 h2 span{
+    font-weight: 400;
+font-size: 14px;
+text-transform: capitalize;
+color: #8b8b8b;
+}
+#fitness .card1 .btn-primary{
+padding: 8px 75px;
+background: var(--orange-orange-500);
+}
+
+#fitness #card1{
+    border: 3px solid var(--red-red-500);
+
+}
+#fitness #card1 p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+text-transform: capitalize;
+text-align: center;
+color: var(--red-red-500);
+}
+#fitness #card1 .btn-primary{
+    background: var(--red-red-500);
+}
+
+/* -- === FITNESS ENDS HERE === -- */
+/* -- === CUSTOMER STARTS HERE === -- */
+#customer{
+    margin-bottom: 80px;
+}
+#customer h3{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+}
+#customer h3 span{
+    color: var(--red-red-500);
+}
+#customer p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+margin: 24px 0 12px;
+}
+.animate-left {
+    opacity: 0;
+    transform: translateX(-50px); 
+    transition: all 1s ease-out;
+}
+
+.animate-left.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+/* Bottom to up animation */
+.animate-bottom {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease-out;
+}
+
+.animate-bottom.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Right to left animation */
+.animate-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: all 1s ease-out;
+}
+
+.animate-right.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+#customer .customercard{
+    border-radius: 12px;
+    padding: 15px;
+width: 522px;
+height: 192px;
+    box-shadow: 0 8px 12px 0 rgba(217, 10, 20, 0.16);
+background: var(--red-red-900);
+margin-top: 120px;
+}
+#customer .customercard h2{
+    font-family: var(--second-family);
+font-weight: 600;
+font-size: 20px;
+text-transform: capitalize;
+color: #fff;
+margin: 16px 0 10px 10px;
+}
+#customer .customercard h6{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+text-transform: capitalize;
+color: #8b8b8b;
+margin: 0 0 10px 10px;
+
+}
+#customer .customercard p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 13px;
+text-transform: capitalize;
+text-align: justify;
+color: #fff;
+margin-left: 10px;
+line-height: 20px;
+}
+
+
+
+
+
+
+
+
+
+/* -- === CUSTOMER ENDS HERE === -- */
+/* -- === TRAINER STARTS HERE === -- */
+#trainer{
+    margin-bottom: 80px;
+}
+#trainer h2{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+text-transform: capitalize;
+color: #fff;
+}
+#trainer h2 span{
+    color: var(--red-red-500);
+}
+#trainer p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+margin: 30px 0 20px;
+}
+
+#trainer .trainer_contact{
+    box-shadow: 0 1px 8px 0 rgba(217, 10, 20, 0.12);
+background: var(--grey-grey-800);
+border-radius: 12px;
+padding: 0px 0px 8px;
+}
+#trainer .trainer_card h2{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 24px;
+text-transform: capitalize;
+color: #fff;
+padding: 16px 0 6px 20px;
+}
+#trainer .trainer_card p{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+text-transform: capitalize;
+color: var(--grey-grey-200);
+padding-left: 20px;
+}
+#trainer .trainer_card a{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+text-transform: capitalize;
+color: #fff;
+margin: 10px 0 6px 20px;
+}
+
+#blogpost h2{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+text-transform: capitalize;
+color: #fff;
+}
+#blogpost h2 span{
+    color: var(--red-red-500);
+}
+#blogpost p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+text-transform: capitalize;
+text-align: center;
+color: #fff;
+margin: 24px 0;
+}
+
+/* -- === TRAINER ENDS HERE === -- */
+/* -- === FOOTER STARTS HERE === -- */
+
+#footer{
+    background: #181818;
+    margin-top: 80px;
+}
+#footer .footer_logo img{
+    margin-top: 60px;
+}
+#footer .footer_logo p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+text-align: justify;
+color: #888;
+text-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.35);
+opacity: 0.9;
+margin: 24px 0;
+}
+#footer .footer_logo p .years{
+    color: var(--red-red-500);
+}
+#footer .footer_logo p .join{
+    color: var(--orange-orange-500);
+}
+
+#footer .social_media{
+    margin-bottom: 30px;
+}
+#footer .social_media a{
+    color: #fff;
+    margin: 0 20px;
+}
+
+
+#footer .company_manu h2{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+text-transform: capitalize;
+text-align: center;
+color: var(--red-red-500);
+margin: 60px 0 40px;
+}
+#footer .company_manu p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+text-transform: capitalize;
+text-align: center;
+color: #888;
+margin: 24px 0;
+}
+
+#footer .contact{
+color: #c5c5c5;
+margin: 0 10px;
+text-align: center;
+
+
+}
+.contact{
+    padding: 20px 0;
+}
+/* -- === FOOTER ENDS HERE === -- */
+
+
